@@ -1,4 +1,188 @@
 
+/* =================================
+   ELEGANT WEDDING TEMPLATE
+   PREMIUM DESIGN SYSTEM
+================================= */
+
+:root {
+  --paper: #f7f2eb;
+  --ink: #443b34;
+  --muted: #85776b;
+  --gold: #aa895b;
+  --line: #dfd2c1;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 20px;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.cover {
+  min-height: 100svh;
+  position: relative;
+  background:
+    linear-gradient(
+      rgba(35, 29, 24, .35),
+      rgba(35, 29, 24, .55)
+    ),
+    var(--cover-image, linear-gradient(135deg, #b8a38d, #51463c));
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 30px 20px;
+}
+
+.cover h1 {
+  font-size: clamp(42px, 10vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.cover p {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.section {
+  padding: 90px 20px;
+}
+
+.section h2 {
+  font-size: clamp(36px, 8vw, 55px);
+  margin-bottom: 20px;
+}
+
+.section p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+button, .button {
+  display: inline-block;
+  padding: 13px 30px;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover, .button:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.divider {
+  width: 55px;
+  height: 1px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.card {
+  background: var(--white);
+  padding: 35px 25px;
+  margin: 20px auto;
+  border: 1px solid var(--line);
+  max-width: 550px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.floating {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99;
+  border-radius: 50px;
+  box-shadow: 0 5px 20px #0002;
+}
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 65px 18px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 260px;
+  }
+}
+
 :root {
   --ew-cream: #faf7f2;
   --ew-white: #ffffff;
