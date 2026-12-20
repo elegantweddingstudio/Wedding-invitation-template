@@ -1,0 +1,77 @@
+
+:root {
+  --ew-cream: #faf7f2;
+  --ew-white: #ffffff;
+  --ew-gold: #b89562;
+  --ew-dark: #302b27;
+  --ew-muted: #81786f;
+  --ew-border: #e9dfd2;
+  --ew-radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ew-cream);
+  color: var(--ew-dark);
+  font-family: Georgia, serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: min(100% - 32px, 720px);
+  margin-inline: auto;
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.card {
+  background: var(--ew-white);
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius);
+  padding: 24px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--ew-gold);
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 40px 0;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
+w
